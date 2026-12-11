@@ -1,9 +1,9 @@
 <?php
 $host   = 'db.fr-roub1.bengt.wasmernet.com';
 $port   = '20184';
-$dbname = 'stock_opname';
-$dbuser = 'user_a2e7c23a';
-$dbpass = 'pw_XVc32h58LGUKszLr1XCGg8R8FVDzTAcy';
+$dbname = 'db_dd989921';
+$dbuser = 'user_2c44bd11';
+$dbpass = 'pw_ZWDW5LkJVI1o1t14W7WV8svagYpsPgqV';
 
 $message = '';
 $days = ['Kamis', 'Jumat', 'Sabtu', 'Minggu', 'Senin', 'Selasa', 'Rabu'];
@@ -68,7 +68,7 @@ try {
     $formData = [];
 
     foreach ($existingItems as $idx => $item) {
-        $itemId = $item['id'];
+        $itemId = (int)$item['id'];
         $salesRows = $pdo->query("SELECT * FROM sales_reports WHERE item_id = $itemId")->fetchAll();
         
         $salesByDay = [];
