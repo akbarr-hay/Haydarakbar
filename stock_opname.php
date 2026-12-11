@@ -4,9 +4,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action']) && $_POST['
 
     $host   = 'db.fr-roub1.bengt.wasmernet.com';
     $port   = '20184';
-    $dbname = 'stock_opname';
-    $dbuser = 'user_a2e7c23a';
-    $dbpass = 'pw_XVc32h58LGUKszLr1XCGg8R8FVDzTAcy';
+    $dbname = 'db_dd989921';
+    $dbuser = 'user_2c44bd11';
+    $dbpass = 'pw_ZWDW5LkJVI1o1t14W7WV8svagYpsPgqV';
 
     try {
         $pdo = new PDO("mysql:host=$host;port=$port;dbname=$dbname;charset=utf8mb4", $dbuser, $dbpass, [
@@ -63,9 +63,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action']) && $_POST['
 
     $host   = 'db.fr-roub1.bengt.wasmernet.com';
     $port   = '20184';
-    $dbname = 'stock_opname';
-    $dbuser = 'user_a2e7c23a';
-    $dbpass = 'pw_XVc32h58LGUKszLr1XCGg8R8FVDzTAcy';
+    $dbname = 'db_dd989921';
+    $dbuser = 'user_2c44bd11';
+    $dbpass = 'pw_ZWDW5LkJVI1o1t14W7WV8svagYpsPgqV';
 
     try {
         $pdo = new PDO("mysql:host=$host;port=$port;dbname=$dbname;charset=utf8mb4", $dbuser, $dbpass, [
@@ -89,9 +89,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action']) && $_POST['
 
     $host   = 'db.fr-roub1.bengt.wasmernet.com';
     $port   = '20184';
-    $dbname = 'stock_opname';
-    $dbuser = 'user_a2e7c23a';
-    $dbpass = 'pw_XVc32h58LGUKszLr1XCGg8R8FVDzTAcy';
+    $dbname = 'db_dd989921';
+    $dbuser = 'user_2c44bd11';
+    $dbpass = 'pw_ZWDW5LkJVI1o1t14W7WV8svagYpsPgqV';
 
     try {
         $pdo = new PDO("mysql:host=$host;port=$port;dbname=$dbname;charset=utf8mb4", $dbuser, $dbpass, [
