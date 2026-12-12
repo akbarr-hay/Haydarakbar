@@ -1,9 +1,9 @@
 <?php
 $host   = 'db.fr-roub1.bengt.wasmernet.com';
 $port   = '20184';
-$dbname = 'db_dd989921';
-$dbuser = 'user_2c44bd11';
-$dbpass = 'pw_ZWDW5LkJVI1o1t14W7WV8svagYpsPgqV';
+$dbname = 'Sample';
+$dbuser = 'user_2995019a';
+$dbpass = 'pw_C5QRg4Cd493iadB3EQhPNJZu2hNxV0aC';
 
 $message = '';
 $days = ['Kamis', 'Jumat', 'Sabtu', 'Minggu', 'Senin', 'Selasa', 'Rabu'];
@@ -570,7 +570,7 @@ function addNewRow() {
 }
 
 function copyDayReport(day) {
-    let text = "*T22A Spbu sektor 3*\n";
+    let text = "*F8YF - Grand Mutiara*\n";
     let validItemIndex = 1;
     let slotCount = 0;
 
