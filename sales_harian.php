@@ -1,9 +1,9 @@
 <?php 
 $host = 'db.fr-roub1.bengt.wasmernet.com';
 $port = '20184';
-$dbname = 'db_dd989921';
-$dbuser = 'user_2c44bd11';
-$dbpass = 'pw_ZWDW5LkJVI1o1t14W7WV8svagYpsPgqV';
+$dbname = 'Sample';
+$dbuser = 'user_2995019a';
+$dbpass = 'pw_C5QRg4Cd493iadB3EQhPNJZu2hNxV0aC';
 
 $pdo = null;
 $db_error = null;
@@ -54,7 +54,7 @@ if ($pdo && $_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action']) && 
 
             if ($sales_raw !== '' || $struk_raw !== '') {
                 $sales = floatval(str_replace('.', '', $sales_raw));
-                $struk = floatval(str_replace('.', '', $struk_raw));
+                $struk = intval(str_replace('.', '', $struk_raw));
                 $stmt_daily->execute([$selected_bulan, $selected_tahun, $tgl, $sales, $struk, $sales, $struk]);
             } else {
                 $stmt_del = $pdo->prepare("DELETE FROM sales_daily WHERE bulan=? AND tahun=? AND tgl=?");
