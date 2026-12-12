@@ -570,7 +570,7 @@ function addNewRow() {
 }
 
 function copyDayReport(day) {
-    let text = "*F8YF - Grand Mutiara*\n";
+    let text = "*T22A - SPBU Bintaro Sektor 3*\n";
     let validItemIndex = 1;
     let slotCount = 0;
 
