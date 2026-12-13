@@ -743,7 +743,7 @@
             </div>
         </div>
 
-        <div class="sidebar-footer">- &copy M.H.R -</div>
+        <div class="sidebar-footer">- &copy H.A.Y -</div>
     </aside>
 
     <main class="main-content">
