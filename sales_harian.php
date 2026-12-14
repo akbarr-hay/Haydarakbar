@@ -1100,7 +1100,7 @@ $num_days = (int) date('t', mktime(0, 0, 0, $selected_bulan, 1, $selected_tahun)
 
             const textOutput = `Laporan sales 
 BULAN : ${bulan} ${tahun}
-TOKO. :  F8YF/GRAND MUTIARA
+TOKO. :  T22A/SPBU SEKTOR 3
 
 Tgl_sales_struk_apc
   
